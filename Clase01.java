@@ -7,5 +7,5 @@ public class Clase01 {
 
     void mascota02 (){
         System.out.println("hola mi nombre es");
-    }
+    }//mi primer metodo
 }
